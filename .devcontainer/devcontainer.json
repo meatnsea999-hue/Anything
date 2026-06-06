@@ -1,0 +1,20 @@
+{
+  "name": "Anything Codespace",
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "remoteUser": "codespace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.vscode-pull-request-github"
+      ],
+      "settings": {}
+    }
+  },
+  "postCreateCommand": "echo 'Codespace ready!'",
+  "forwardPorts": []
+}
